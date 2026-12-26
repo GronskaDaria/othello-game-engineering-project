@@ -24,7 +24,7 @@ public class BruteForcePlayer : IComputerPlayer
         return bestMove;
     }
 
-    private int Search(GameState state, Player me)
+    public int Search(GameState state, Player me)
     {
         if (state.GameOver)
         {
