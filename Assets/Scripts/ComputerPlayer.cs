@@ -1,7 +1,7 @@
 using UnityEngine;
 using System;
 
-public class ComputerPlayer
+public class ComputerPlayer : IComputerPlayer
 {
     private readonly int depth;
 
